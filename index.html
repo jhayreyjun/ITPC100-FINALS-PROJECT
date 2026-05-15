@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="profile-container">
+            <div class="profile-placeholder">
+                <span><img src="profile.jpg" alt="My Profile Photo" class="profile-img"></span>
+            </div>
+        </div>
+        <h1>Hello, I'm <span class="highlight">Jhayreyjun Ytoc</span></h1>
+        <p class="tagline">Welcome to my portfolio</p>
+        <!-- TODO: Add animated intro, social links, CTA button -->
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="about-content">
+            <div class="about-photo">
+                <!-- PLACE YOUR ABOUT PHOTO HERE -->
+                <!-- <img src="images/about.jpg" alt="About Me Photo" class="about-img"> -->
+
+                <!-- Placeholder -->
+                <div class="about-placeholder">
+                    <span><img src="about.jpg" alt="About Me Photo" class="about-img"></span>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>[Write a brief introduction about yourself here...]</p>
+                <!-- TODO: Add skills bars, timeline, download resume button -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies">
+        <h2>My Hobbies</h2>
+        <div class="hobby-placeholder">
+            <p>Alaws pa nahuman</p>
+            <!-- TODO: Add grid of hobby cards with icons/images and descriptions -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form" id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div id="formStatus"></div>
+        <!-- TODO: Add contact info, social links, success/error message styling, map -->
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Portfolio JhayYtoc</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
