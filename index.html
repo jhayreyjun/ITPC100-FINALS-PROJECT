@@ -3,80 +3,297 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+
+    <title>Jhayreyjun Ytoc | Modern Portfolio</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="styles.css">
-<base target="_blank">
 </head>
+
 <body>
 
-    <!-- Navigation -->
+    <!-- BACKGROUND BLUR -->
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+
+    <!-- NAVBAR -->
     <nav>
+
+        <div class="logo">JhayYtoc</div>
+
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#hobbies">Hobbies</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+
     </nav>
 
-    <!-- Home Section -->
-    <section id="home">
-        <div class="profile-container">
-            <div class="profile-placeholder">
-                <span><img src="profile.jpg" alt="My Profile Photo" class="profile-img"></span>
+    <!-- HERO -->
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>
+                Jhayreyjun
+                <span>Ytoc</span>
+            </h1>
+
+            <h2 class="typing">
+                Graphic Designer | Web Designer
+            </h2>
+
+            <p>
+                Visual Graphic Design NC III passer focused on
+                modern design, creativity, discipline, and growth.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contact" class="btn">
+                    Contact Me
+                </a>
+
+                <a href="#projects" class="btn-outline">
+                    View Projects
+                </a>
+
             </div>
+
         </div>
-        <h1>Hello, I'm <span class="highlight">Jhayreyjun Ytoc</span></h1>
-        <p class="tagline">Welcome to my portfolio</p>
-        <!-- TODO: Add animated intro, social links, CTA button -->
+
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Profile Photo">
+        </div>
+
     </section>
 
-    <!-- About Section -->
+    <!-- ABOUT -->
     <section id="about">
-        <div class="about-content">
-            <div class="about-photo">
-                <!-- PLACE YOUR ABOUT PHOTO HERE -->
-                <!-- <img src="images/about.jpg" alt="About Me Photo" class="about-img"> -->
 
-                <!-- Placeholder -->
-                <div class="about-placeholder">
-                    <span><img src="about.jpg" alt="About Me Photo" class="about-img"></span>
-                </div>
+        <div class="section-title">
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="about.jpg" alt="About Photo">
             </div>
+
             <div class="about-text">
-                <h2>About Me</h2>
-                <p>[Write a brief introduction about yourself here...]</p>
-                <!-- TODO: Add skills bars, timeline, download resume button -->
+
+                <p>
+                    I am a 19-year-old senior high school graduate with honors
+                    and a Visual Graphic Design NC III passer.
+                </p>
+
+                <p>
+                    I enjoy creating modern designs, improving my creative skills,
+                    and learning new techniques in digital graphics.
+                </p>
+
+                <p>
+                    My goal is to improve my experience and grow in the creative industry.
+                </p>
+
+                <div class="about-info">
+
+                    <div class="info-box">
+                        <h3>3</h3>
+                        <p>Designs</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>5+</h3>
+                        <p>Months Editing</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h3>100%</h3>
+                        <p>Passion</p>
+                    </div>
+
+                </div>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- Hobbies Section -->
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <div class="section-title">
+            <h2>Skills</h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h3>Graphic Design</h3>
+                <p>Photoshop, Canva, Layout Design</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Web Design</h3>
+                <p>HTML, CSS, Responsive Design</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-video"></i>
+                <h3>Video Editing</h3>
+                <p>Transitions, effects, short edits</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Creative Ideas</h3>
+                <p>Modern concepts and clean visuals</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+
+        <div class="section-title">
+            <h2>Projects</h2>
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="download.webp" alt="Project">
+                <h3>Gaming Poster</h3>
+                <p>Modern esports poster design.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="OIP.webp" alt="Project">
+                <h3>Videos Edited</h3>
+                <p>Responsive modern portfolio website.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="bible.jpg" alt="Project">
+                <h3>Infographics Layout</h3>
+                <p>Clean branding and modern visuals.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HOBBIES -->
     <section id="hobbies">
-        <h2>My Hobbies</h2>
-        <div class="hobby-placeholder">
-            <p>Alaws pa nahuman</p>
-            <!-- TODO: Add grid of hobby cards with icons/images and descriptions -->
+
+        <div class="section-title">
+            <h2>My Hobbies</h2>
         </div>
+
+        <div class="hobbies-container">
+
+            <div class="hobby-card">
+                <i class="fa-solid fa-gamepad"></i>
+                <h3>Gaming</h3>
+                <p>I enjoy strategy and competitive games.</p>
+            </div>
+
+            <div class="hobby-card">
+                <i class="fa-solid fa-headphones"></i>
+                <h3>Music</h3>
+                <p>I listen to music while editing and designing.</p>
+            </div>
+
+            <div class="hobby-card">
+                <i class="fa-solid fa-camera"></i>
+                <h3>Photography</h3>
+                <p>I enjoy capturing aesthetic shots and visuals.</p>
+            </div>
+
+        </div>
+
     </section>
 
-    <!-- Contact Section -->
+    <!-- CONTACT -->
     <section id="contact">
-        <h2>Contact Me</h2>
-        <form class="contact-form" id="contactForm">
-            <input type="text" id="name" placeholder="Your Name" required>
-            <input type="email" id="email" placeholder="Your Email" required>
-            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-            <button type="submit">Send Message</button>
-        </form>
-        <div id="formStatus"></div>
-        <!-- TODO: Add contact info, social links, success/error message styling, map -->
+
+        <div class="section-title">
+            <h2>Contact Me</h2>
+        </div>
+
+        <div class="contact-container">
+
+            <form id="contactForm" class="contact-form">
+
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <input type="email" id="email" placeholder="Your Email" required>
+
+                <textarea id="message" rows="6" placeholder="Your Message"></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
     </section>
 
+    <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 Portfolio JhayYtoc</p>
+
+        <h3>Jhayreyjun Ytoc</h3>
+
+        <p>Modern Creative Portfolio</p>
+
+        <div class="socials">
+
+            <a href="#">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-tiktok"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-github"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 All Rights Reserved
+        </p>
+
     </footer>
 
+    <!-- JS -->
     <script src="script.js"></script>
+
 </body>
 </html>
